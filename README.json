@@ -170,7 +170,7 @@
                 "open_issues": 0,
                 "owner": "kkakkkka",
                 "repo": "ETRIS",
-                "stars": 153,
+                "stars": 152,
                 "topics": [
                   "deep-learning",
                   "deep-neural-networks",
@@ -917,7 +917,7 @@
                 "open_issues": 83,
                 "owner": "czczup",
                 "repo": "ViT-Adapter",
-                "stars": 1511,
+                "stars": 1510,
                 "topics": [
                   "adapter",
                   "object-detection",
@@ -1139,7 +1139,7 @@
                 "open_issues": 10,
                 "owner": "ziplab",
                 "repo": "SPT",
-                "stars": 77,
+                "stars": 76,
                 "topics": [
                   "adapter",
                   "lora",
@@ -1221,7 +1221,7 @@
                 "open_issues": 115,
                 "owner": "microsoft",
                 "repo": "LoRA",
-                "stars": 13953,
+                "stars": 13952,
                 "topics": [
                   "adaptation",
                   "deberta",
@@ -1536,7 +1536,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T15:56:31.439Z",
+    "last_updated": "2026-12-02T21:26:08.628Z",
     "original_repository_info": {
       "archived": false,
       "description": "Collection of awesome parameter-efficient fine-tuning resources. ",
